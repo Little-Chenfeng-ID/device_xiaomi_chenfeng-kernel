@@ -62,6 +62,7 @@ proxy-consumer.ko
 rpmh-regulator.ko
 stub-regulator.ko
 debug-regulator.ko
+n_gsm.ko
 arm_smmu.ko
 msm_dma_iommu_mapping.ko
 qcom_iommu_util.ko

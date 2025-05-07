@@ -62,6 +62,7 @@ proxy-consumer.ko
 rpmh-regulator.ko
 stub-regulator.ko
 debug-regulator.ko
+n_gsm.ko
 arm_smmu.ko
 msm_dma_iommu_mapping.ko
 qcom_iommu_util.ko
@@ -126,6 +127,8 @@ mhi_dev_satellite.ko
 phy-qcom-ufs-qmp-v4.ko
 pinctrl-spmi-gpio.ko
 pinctrl-spmi-mpp.ko
+gpio-tiantong.ko
+gpio-mi-t1.ko
 pwm-qti-lpg.ko
 pci-msm-drv.ko
 qcom-spmi-wled.ko
@@ -222,9 +225,8 @@ redriver.ko
 nb7vpq904m.ko
 pm8941-pwrkey.ko
 qcom-hv-haptics.ko
-aw8697-haptic.ko
-si_haptic.ko
-mi_fp.ko
+haptic.ko
+goodix_fod.ko
 i2c-msm-geni.ko
 i3c-master-msm-geni.ko
 ir-spi.ko
@@ -333,5 +335,4 @@ msm-mmrm.ko
 smcinvoke_dlkm.ko
 swinfo.ko
 xiaomi_touch.ko
-goodix_core.ko
-focaltech_touch.ko
+synaptics_tcm2.ko

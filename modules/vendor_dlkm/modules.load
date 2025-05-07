@@ -7,6 +7,8 @@ mhi_dev_satellite.ko
 phy-qcom-ufs-qmp-v4.ko
 pinctrl-spmi-gpio.ko
 pinctrl-spmi-mpp.ko
+gpio-tiantong.ko
+gpio-mi-t1.ko
 pwm-qti-lpg.ko
 pci-msm-drv.ko
 qcom-spmi-wled.ko
@@ -103,9 +105,8 @@ redriver.ko
 nb7vpq904m.ko
 pm8941-pwrkey.ko
 qcom-hv-haptics.ko
-aw8697-haptic.ko
-si_haptic.ko
-mi_fp.ko
+haptic.ko
+goodix_fod.ko
 i2c-msm-geni.ko
 i3c-master-msm-geni.ko
 ir-spi.ko
@@ -279,9 +280,9 @@ ubwcp.ko
 btpower.ko
 bt_fm_slim.ko
 radio-i2c-rtc6226-qca.ko
+tango32.ko
 xiaomi_touch.ko
-goodix_core.ko
-focaltech_touch.ko
+synaptics_tcm2.ko
 qca_cld3_kiwi_v2.ko
 qca_cld3_qca6750.ko
 cnss2.ko

@@ -8,9 +8,9 @@ UNPACKBOOTIMG=../../../system/tools/mkbootimg/unpack_bootimg.py
 ROM_ZIP=$1
 
 declare -a DTBO_PANEL_PATCHES=(
-    "Peridot:dsi_n16t_36_0f_0b_dsc_vid"
-    "Peridot:dsi_n16t_42_02_0a_dsc_vid"
-    "Peridot:dsi_n16t_42_0a_0c_dsc_vid"
+    "Chenfeng:dsi_n9_42_02_0a_dsc_cmd_mi"
+    "Chenfeng:dsi_n9_42_02_0a_p11_dsc_cmd_mi"
+    "Chenfeng:dsi_n9_42_02_0a_p2_dsc_cmd_mi"
 )
 
 error_handler() {
@@ -159,7 +159,7 @@ mkdtboimg \
 echo "    + Generated images/dtbo.img"
 
 # Add touch modules to vendorboot for recovery
-for module in xiaomi_touch.ko goodix_core.ko focaltech_touch.ko; do
+for module in xiaomi_touch.ko synaptics_tcm2.ko; do
     cp modules/vendor_dlkm/$module modules/vendor_boot/
     echo $module >> modules/vendor_boot/modules.load.recovery
 done

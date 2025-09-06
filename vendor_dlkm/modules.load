@@ -7,6 +7,8 @@ mhi_dev_satellite.ko
 phy-qcom-ufs-qmp-v4.ko
 pinctrl-spmi-gpio.ko
 pinctrl-spmi-mpp.ko
+gpio-tiantong.ko
+gpio-mi-t1.ko
 pwm-qti-lpg.ko
 pci-msm-drv.ko
 qcom-spmi-wled.ko
@@ -103,6 +105,7 @@ redriver.ko
 nb7vpq904m.ko
 pm8941-pwrkey.ko
 qcom-hv-haptics.ko
+haptic.ko
 goodix_fod.ko
 i2c-msm-geni.ko
 i3c-master-msm-geni.ko
@@ -132,7 +135,6 @@ leds-qti-flash.ko
 leds-qti-tri-led.ko
 mi_mempool.ko
 proc_exit.ko
-mi_wmark.ko
 binder_prio.ko
 mi_log.ko
 mi_exception_log.ko
@@ -166,7 +168,6 @@ millet_binder.ko
 millet_sig.ko
 millet_oem_cgroup.ko
 migt.ko
-speed_touch.ko
 powersave.ko
 ofpart.ko
 chipreg.ko
@@ -280,8 +281,8 @@ btpower.ko
 bt_fm_slim.ko
 radio-i2c-rtc6226-qca.ko
 tango32.ko
-synaptics_tcm2.ko
 xiaomi_touch.ko
+synaptics_tcm2.ko
 qca_cld3_kiwi_v2.ko
 qca_cld3_qca6750.ko
 cnss2.ko

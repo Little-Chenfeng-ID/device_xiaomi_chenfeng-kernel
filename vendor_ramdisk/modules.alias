@@ -123,6 +123,7 @@ alias of:N*T*Cqcom,spmi-glink-debug pmic_glink_debug
 alias of:N*T*Cqcom,spmi-glink-debugC* pmic_glink_debug
 alias of:N*T*Cqcom,i2c-glink-debug pmic_glink_debug
 alias of:N*T*Cqcom,i2c-glink-debugC* pmic_glink_debug
+alias tty-ldisc-21 n_gsm
 alias of:N*T*Cqcom,pineapple-pinctrl pinctrl_pineapple
 alias of:N*T*Cqcom,pineapple-pinctrlC* pinctrl_pineapple
 alias of:N*T*Cqcom,pineapple-vm-pinctrl pinctrl_pineapple
@@ -392,6 +393,8 @@ alias of:N*T*Carm,coresight-static-replicator coresight_replicator
 alias of:N*T*Carm,coresight-static-replicatorC* coresight_replicator
 alias amba:d???BB909 coresight_replicator
 alias amba:d???BB9EC coresight_replicator
+alias of:N*T*Cmdm,mi_t1_chip gpio_mi_t1
+alias of:N*T*Cmdm,mi_t1_chipC* gpio_mi_t1
 alias platform:hdmi-audio-codec snd_soc_hdmi_codec
 alias of:N*T*Cqcom,volcano-pinctrl pinctrl_volcano
 alias of:N*T*Cqcom,volcano-pinctrlC* pinctrl_volcano
@@ -850,6 +853,7 @@ alias pwm:pwm-lpg pwm_qti_lpg
 alias of:N*T*Cqcom,wcd939x-i2c wcd_usbss_i2c
 alias of:N*T*Cqcom,wcd939x-i2cC* wcd_usbss_i2c
 alias i2c:wcd939x wcd_usbss_i2c
+alias i2c:awinic_haptic haptic
 alias of:N*T*Cqcom,pcie-i2c-ntn3 pci_msm_drv
 alias of:N*T*Cqcom,pcie-i2c-ntn3C* pci_msm_drv
 alias of:N*T*Cqcom,pineapple-gpucc gpucc_pineapple
